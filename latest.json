@@ -1,7 +1,7 @@
 {
-  "version": "1.0.9",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.9.zip",
-  "sha256": "70918b294b4bf3d19f354ebf37077ccc75d811c1ca7daa019648bd0063cd592c",
+  "version": "1.0.10",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.10.zip",
+  "sha256": "f6cf4b0ce3ad628129dd900dc8f6243a5c6c96b664b2b371e760cff20c9e9d6b",
   "title": "La mezzanotte che non arriva",
   "notes": [
     "Nuovo dungeon, livello 28: il Campanile della Vigilia. Berta suona da novantun anni e pretende pubblico.",
@@ -13,5 +13,5 @@
   "date": "2026-12-24",
   "native": 1,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 5275519
+  "size": 5276859
 }
