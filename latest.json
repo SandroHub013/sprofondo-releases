@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.3.zip",
-  "sha256": "22fdb0ba76bec73f6eefe986f3dd8cfd797fa971b36ee6b88b43d43dae139325",
+  "version": "1.0.4",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.4.zip",
+  "sha256": "1fe80cc2780d4c5cca3afbcbd877178ded41c06d5fc1b3522d5c4920cf277a02",
   "title": "La porta è aperta",
   "notes": [
     "Prima versione."
@@ -9,5 +9,5 @@
   "date": "2026-12-24",
   "native": 1,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 5683019
+  "size": 5683024
 }
