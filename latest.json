@@ -1,13 +1,17 @@
 {
-  "version": "1.0.6",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.6.zip",
-  "sha256": "7f60eef7034dcb1f2fd03d3d7fac3122f595359aef759fb09d9dc0e51b5cfe11",
-  "title": "La porta è aperta",
+  "version": "1.0.7",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.7.zip",
+  "sha256": "a6396a337ebce879ed1cbd09545fc80e1f492ed438e7720bf6e57b18fb28ea4f",
+  "title": "La mezzanotte che non arriva",
   "notes": [
-    "Prima versione."
+    "Nuovo dungeon, livello 28: il Campanile della Vigilia. Berta suona da novantun anni e pretende pubblico.",
+    "Il Dodicesimo Rintocco: una campana colpisce ogni 4 secondi e accorcia le ricariche.",
+    "Carbone dei Cattivi: chi muore lascia braci. Per le build che amano far soffrire con calma.",
+    "Nuovi talenti vicino alla Luce: Campane a festa.",
+    "Santuari nei dungeon: toccali per 25 secondi di benedizione."
   ],
   "date": "2026-12-24",
   "native": 1,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 5683071
+  "size": 5689210
 }
