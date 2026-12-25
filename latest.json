@@ -1,7 +1,7 @@
 {
-  "version": "1.0.14",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.14.zip",
-  "sha256": "c955f6a7539af3ec423dcafad65276beb275a7fbc271389ef4d3a05bc879e787",
+  "version": "1.0.15",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.15.zip",
+  "sha256": "4f95a4e84c35093773607163bcda91845f625564b124bfbc8fec526a0eb8792c",
   "title": "Il pranzo che non finisce",
   "notes": [
     "Buon Natale da Valnera. Zia Ortensia serve da mezzogiorno di novantun anni fa. Non si alza nessuno.",
@@ -9,10 +9,10 @@
     "Il Servizio Buono lancia piatti quando ti colpiscono. La Grappa di Ortensia trasforma la pozione in un’arma.",
     "Forzieri maledetti: abbatti i guardiani e ci trovi un oggetto in più e più oro.",
     "Nuovi talenti vicino al Sangue: Tavolata.",
-    "Nell’Abisso scegli il piano da farmare. Insieme, bottino ed esperienza del dungeon per tutti. In Eroe, Statistiche spiega ogni attributo."
+    "Abisso: scegli il piano da farmare. Insieme: bottino del dungeon per tutti. Talenti: la pagina Attributi spiega a cosa servono."
   ],
   "date": "2026-12-25",
   "native": 1,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 5295887
+  "size": 5300442
 }
