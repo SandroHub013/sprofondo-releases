@@ -1,18 +1,15 @@
 {
-  "version": "1.0.16",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.16.zip",
-  "sha256": "a5af30c17e5a8fe268372ac5f2e338ba81a2af1b6d11970d33e5fc4eab427051",
-  "title": "Il pranzo che non finisce",
+  "version": "1.0.17",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.17.zip",
+  "sha256": "614b21ead978f027b86b7573cf04b11b23a4618a902b92013a6c047a539a77d6",
+  "title": "Eredità di Marda",
   "notes": [
-    "Buon Natale da Valnera. Zia Ortensia serve da mezzogiorno di novantun anni fa. Non si alza nessuno.",
-    "Nuovo set per tutte le classi, Avanzi di Natale: cure, pozioni e bis fino a scoppiare.",
-    "Il Servizio Buono lancia piatti quando ti colpiscono. La Grappa di Ortensia trasforma la pozione in un’arma.",
-    "Forzieri maledetti: abbatti i guardiani e ci trovi un oggetto in più e più oro.",
-    "Nuovi talenti vicino al Sangue: Tavolata.",
-    "Ogni dungeon ha la sua card illustrata, con bottino e difficoltà. Insieme il gruppo scende da solo, anche a schermo spento."
+    "Nuovo dungeon: Pozzo della Badessa, con Ermete ad aspettarti.",
+    "Nuovo leggendario: Eredità di Marda.",
+    "Nuovo gruppo di talenti: Sentiero del Tuono."
   ],
-  "date": "2026-12-25",
+  "date": "2026-12-27",
   "native": 2,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 5571475
+  "size": 6083242
 }
