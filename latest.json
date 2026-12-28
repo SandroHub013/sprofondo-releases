@@ -1,7 +1,7 @@
 {
-  "version": "1.0.17",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.17.zip",
-  "sha256": "614b21ead978f027b86b7573cf04b11b23a4618a902b92013a6c047a539a77d6",
+  "version": "1.0.18",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.18.zip",
+  "sha256": "63b555bb67746f9ec0f01352386e119e8a7cfaac0728215c62d9361b3c08d1bb",
   "title": "Eredità di Marda",
   "notes": [
     "Nuovo dungeon: Pozzo della Badessa, con Ermete ad aspettarti.",
@@ -11,5 +11,5 @@
   "date": "2026-12-27",
   "native": 2,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 6083242
+  "size": 6137845
 }
