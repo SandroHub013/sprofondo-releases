@@ -1,17 +1,17 @@
 {
-  "version": "1.0.19",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.19.zip",
-  "sha256": "a040f420af41845c34f045e0e9a25cd9e57440e2321ec5583b45adcf951abca4",
-  "title": "La cantina di Ortensia",
+  "version": "1.0.20",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.20.zip",
+  "sha256": "cd9a221426b05920f1959bef5e8be7e83a1a598ddf7a5c877ebad2bad8e348b3",
+  "title": "L’inventario di fine anno",
   "notes": [
-    "Nuovo dungeon, livello 46: la Cantina di Ortensia. Il prozio Ubaldo è sceso a prendere una bottiglia novantun anni fa.",
-    "Il Tappo che Salta: ogni schivata o scatto spara sugheri tutto intorno. Per chi non sta mai fermo.",
-    "Il Bicchiere della Staffa: sotto metà vita colpisci molto più forte. Da bere con giudizio.",
-    "Nuovi talenti vicino al Veleno: Annata buona.",
-    "Chi comincia ora ha una prima discesa meno crudele. Ser Mortifero non ha gradito."
+    "Il ragionier Quintino chiude i conti di Valnera. L’anno è lo stesso da novantun volte e il totale non torna mai.",
+    "Il Calamaio di Quintino posa torrette d’inchiostro. La Matita Rossa, sui critici, ti fa girare le matite intorno.",
+    "Secondo set del Cavaliere, i Registri del Revisore: ogni colpo ricevuto viene annotato e restituito.",
+    "Nuovi talenti vicino all’Arcano: Partita doppia.",
+    "Il ladro ha più vita e schiva di suo il 10% dei colpi. Muore molto meno e finge che sia bravura."
   ],
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "native": 2,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 6184323
+  "size": 6187002
 }
