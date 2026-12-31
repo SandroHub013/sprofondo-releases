@@ -1,17 +1,17 @@
 {
-  "version": "1.0.20",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.20.zip",
-  "sha256": "cd9a221426b05920f1959bef5e8be7e83a1a598ddf7a5c877ebad2bad8e348b3",
-  "title": "L’inventario di fine anno",
+  "version": "1.0.21",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.21.zip",
+  "sha256": "2eab1669822ec213ee87e6f0ac74426dd21c837587f820c2fbe568e7e0932296",
+  "title": "La mezzanotte di Valnera",
   "notes": [
-    "Il ragionier Quintino chiude i conti di Valnera. L’anno è lo stesso da novantun volte e il totale non torna mai.",
-    "Il Calamaio di Quintino posa torrette d’inchiostro. La Matita Rossa, sui critici, ti fa girare le matite intorno.",
-    "Secondo set del Cavaliere, i Registri del Revisore: ogni colpo ricevuto viene annotato e restituito.",
-    "Nuovi talenti vicino all’Arcano: Partita doppia.",
-    "Il ladro ha più vita e schiva di suo il 10% dei colpi. Muore molto meno e finge che sia bravura."
+    "Nuovo dungeon, livello 43: l’Orologio di Valnera. Quintino ha trovato la voce mancante: un minuto. È salito lassù e morde.",
+    "La Mezzanotte si presenta con novantun anni di ritardo. Non ha intenzione di scusarsi con calma.",
+    "Il Minuto Mancante: schivate e scatti congelano chi ti sta addosso. Il Razzo di Capodanno: fuochi dalle tue abilità.",
+    "Nuovi talenti vicino alla Tempesta: Conto alla rovescia.",
+    "I boss hanno buona memoria: se ti hanno steso, al ritorno te lo faranno notare."
   ],
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "native": 2,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 6187002
+  "size": 6235148
 }
