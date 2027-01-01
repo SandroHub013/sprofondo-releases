@@ -1,17 +1,17 @@
 {
-  "version": "1.0.21",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.21.zip",
-  "sha256": "2eab1669822ec213ee87e6f0ac74426dd21c837587f820c2fbe568e7e0932296",
-  "title": "La mezzanotte di Valnera",
+  "version": "1.0.22",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.22.zip",
+  "sha256": "89341a8bea3f02118066b6730f91c0ac6af90d208e12421eed9811b963680c7e",
+  "title": "Il primo giorno",
   "notes": [
-    "Nuovo dungeon, livello 43: l’Orologio di Valnera. Quintino ha trovato la voce mancante: un minuto. È salito lassù e morde.",
-    "La Mezzanotte si presenta con novantun anni di ritardo. Non ha intenzione di scusarsi con calma.",
-    "Il Minuto Mancante: schivate e scatti congelano chi ti sta addosso. Il Razzo di Capodanno: fuochi dalle tue abilità.",
-    "Nuovi talenti vicino alla Tempesta: Conto alla rovescia.",
-    "I boss hanno buona memoria: se ti hanno steso, al ritorno te lo faranno notare."
+    "A Valnera è il primo gennaio. Non succedeva da novantun anni e nessuno sa cosa si faccia: molti stanno fermi, per prudenza.",
+    "La Prima Alba premia chi resta quasi illeso. La Prima Pagina è per i duelli: con un solo nemico vicino, picchi molto di più.",
+    "Secondo set del Mago, l’Agenda Intonsa: le abilità accorciano le ricariche e scrivono fulmini.",
+    "Nuovi talenti vicino alla Precisione: Vita nuova. Dura finché non ti colpiscono.",
+    "Il Cavaliere comincia l’anno con l’8% di danno in più. Era il suo unico proposito."
   ],
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "native": 2,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 6235148
+  "size": 6237540
 }
