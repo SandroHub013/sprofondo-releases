@@ -1,17 +1,17 @@
 {
-  "version": "1.0.22",
-  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.22.zip",
-  "sha256": "89341a8bea3f02118066b6730f91c0ac6af90d208e12421eed9811b963680c7e",
-  "title": "Il primo giorno",
+  "version": "1.0.23",
+  "url": "https://raw.githubusercontent.com/SandroHub013/sprofondo-releases/main/bundles/sprofondo-1.0.23.zip",
+  "sha256": "12cebc50d9d79a57fd5b416b304ae3cfcdd3158e756232935c13e15d3bbe80d7",
+  "title": "Chiuso per ferie",
   "notes": [
-    "A Valnera è il primo gennaio. Non succedeva da novantun anni e nessuno sa cosa si faccia: molti stanno fermi, per prudenza.",
-    "La Prima Alba premia chi resta quasi illeso. La Prima Pagina è per i duelli: con un solo nemico vicino, picchi molto di più.",
-    "Secondo set del Mago, l’Agenda Intonsa: le abilità accorciano le ricariche e scrivono fulmini.",
-    "Nuovi talenti vicino alla Precisione: Vita nuova. Dura finché non ti colpiscono.",
-    "Il Cavaliere comincia l’anno con l’8% di danno in più. Era il suo unico proposito."
+    "Nuovo dungeon, livello 57: il Municipio di Valnera. Sulla porta c’è scritto «Torno subito», con la data del 1936.",
+    "La Signora Cesira riceve allo sportello senza appuntamento. Non riceve bene.",
+    "La Delega lascia cartelli che tirano timbri al posto tuo. Il Timbro «Respinto» stordisce chi ti disturba.",
+    "Nuovi talenti vicino al Giudizio: Burocrazia.",
+    "Mappa: «Solo bottino mancante» mostra i posti dove ti resta qualcosa da trovare."
   ],
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "native": 2,
   "apk": "https://github.com/SandroHub013/sprofondo-releases/raw/main/apk/sprofondo.apk",
-  "size": 6237540
+  "size": 6290807
 }
